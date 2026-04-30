@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grampa's Pizzeria | Willy Street, Madison WI</title>
+  <meta name="description" content="A family recipe passed down from Grampa Bill. Quality ingredients, warm service, and sixty years of pizza on Williamson Street in Madison, Wisconsin.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Grampa's Pizzeria | Willy Street, Madison WI">
+  <meta property="og:description" content="A family recipe. A Willy Street table. Sixty years in the making.">
+  <meta property="og:image" content="https://neonframewebdev.github.io/grampas-pizzeria/assets/dish_1.jpg">
+  <meta property="og:url" content="https://neonframewebdev.github.io/grampas-pizzeria/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Grampa's Pizzeria">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Grampa's Pizzeria | Willy Street, Madison WI">
+  <meta name="twitter:description" content="A family recipe. A Willy Street table. Sixty years in the making.">
+  <meta name="twitter:image" content="https://neonframewebdev.github.io/grampas-pizzeria/assets/dish_1.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo_bw.png">
+  <link rel="apple-touch-icon" href="assets/logo_bw.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader" aria-hidden="true">
+    <img src="assets/logo_bw.png" alt="" class="loader-mark">
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- ===== NAV ===== -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Grampa's Pizzeria home">
+        <img src="assets/logo.png" alt="Grampa's Pizzeria" class="logo-img">
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#heritage">Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#reserve"><span class="nav-cta-btn">Reserve</span></a></li>
+      </ul>
+      <button id="menuBtn" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div id="mobileMenu" class="mobile-menu" inert>
+    <button id="menuClose" class="mobile-menu-close" aria-label="Close menu">&times;</button>
+    <ul role="list">
+      <li><a href="#heritage">Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#specials">Specials</a></li>
+      <li><a href="#place">Visit</a></li>
+    </ul>
+    <a href="https://resy.com/cities/madison-wi/venues/grampas-pizzeria" class="mobile-resy-cta" target="_blank" rel="noopener">Reserve a Table on Resy</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-photo" style="background-image: url('assets/dish_1.jpg');" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <h1 class="hero-headline">A family recipe. A Willy Street table. Sixty years in the making.</h1>
+      <p class="hero-sub">Quality ingredients, warm service, and a grandfather who once served pizza to the mayor.</p>
+      <div class="hero-ctas">
+        <a href="https://resy.com/cities/madison-wi/venues/grampas-pizzeria" class="btn btn-primary" target="_blank" rel="noopener">Reserve a Table</a>
+        <a href="https://order.toasttab.com/online/grampas-pizzeria" class="btn btn-ghost" target="_blank" rel="noopener">Order Takeout</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / STORY ===== -->
+  <section id="story" class="story-section">
+    <div class="wrap">
+      <div class="story-inner">
+        <p class="eyebrow">The Story</p>
+        <p class="story-para reveal">Grampa Bill made pizza before it was a trend. He served it to mayors, neighbors, and anyone who walked in. He raised a family on it. Then he passed the recipe down.</p>
+        <p class="story-para reveal">Gilbert Altschul carries that recipe today, one pizza at a time, out of a kitchen on Williamson Street in Madison. The name isn't marketing. It's a real man who wore an Army uniform, won community trophies, and made something people still talk about.</p>
+        <p class="story-para reveal">Come in on a Tuesday for the date night package. Stay for the sticky ginger cake. Come back because the food is that good and the room earns the visit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HERITAGE (cinematic reveal) ===== -->
+  <section id="heritage" class="heritage-section">
+    <div class="heritage-inner">
+      <div class="heritage-primary reveal-heritage">
+        <img
+          src="assets/staff_3.jpg"
+          alt="Grampa Bill and Grandma, WWII era portrait"
+          class="heritage-photo heritage-photo--large"
+          loading="lazy">
+        <blockquote class="heritage-quote reveal-heritage">
+          <p>"The name isn't marketing. It's a real man who wore an Army uniform, won community trophies, and made something people still talk about."</p>
+        </blockquote>
+      </div>
+      <div class="heritage-secondary reveal-heritage">
+        <img
+          src="assets/staff_1.jpg"
+          alt="Grampa Bill presenting pizza to the mayor, 1960s kitchen"
+          class="heritage-photo heritage-photo--small"
+          loading="lazy">
+        <span class="heritage-caption">grampa bill, 1960s</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu" class="menu-section">
+    <div class="wrap">
+      <p class="eyebrow reveal">The Menu</p>
+      <h2 class="section-title reveal">What comes out of the kitchen.</h2>
+
+      <!-- Specials band -->
+      <div id="specials" class="specials-band reveal">
+        <div class="specials-inner">
+          <span class="special-item"><strong>Tuesday</strong> Date Night $60 -- small plate, specialty pizza, dessert, bottle of wine. For two.</span>
+          <span class="special-divider" aria-hidden="true">|</span>
+          <span class="special-item"><strong>Wednesday</strong> Fifty percent off wines over $50.</span>
+          <span class="special-divider" aria-hidden="true">|</span>
+          <span class="special-item"><strong>Sunday</strong> Twenty percent off for anyone who works in the business.</span>
+        </div>
+      </div>
+
+      <!-- Tab switcher -->
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-pizza" id="btn-pizza">Pizza</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-small" id="btn-small">Small Plates</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-salads" id="btn-salads">Salads</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-desserts" id="btn-desserts">Desserts</button>
+      </div>
+
+      <!-- Pizza -->
+      <div class="menu-panel" id="tab-pizza" role="tabpanel" aria-labelledby="btn-pizza">
+        <p class="menu-intro">Eight specialty pies, named the way the kitchen named them.</p>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-name">Basic Pie <span class="menu-note">(build your own)</span></div>
+            <div class="menu-item-price">$14</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Finoccio</div>
+            <div class="menu-item-price">$19&ndash;$23</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Jabroni</div>
+            <div class="menu-item-price">$19&ndash;$23</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Puerco</div>
+            <div class="menu-item-price">$19&ndash;$23</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Brassacre!</div>
+            <div class="menu-item-price">$19&ndash;$23</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Barberini</div>
+            <div class="menu-item-price">$19&ndash;$23</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Goomba</div>
+            <div class="menu-item-price">$19&ndash;$23</div>
+          </li>
+        </ul>
+        <p class="menu-note-block">Gluten-free crust available. Ask your server.</p>
+      </div>
+
+      <!-- Small Plates -->
+      <div class="menu-panel hidden" id="tab-small" role="tabpanel" aria-labelledby="btn-small">
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Pork Confit</div>
+              <div class="menu-item-desc">Cast iron, chimichurri, mustard, giardiniera, sourdough. The one people order twice.</div>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Fresh Mozzarella</div>
+              <div class="menu-item-desc">Made fresh daily. Tomato, basil, balsamic, vanilla sea salt.</div>
+            </div>
+            <div class="menu-item-price">$14</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Cheese Board</div>
+              <div class="menu-item-desc">Madison sourdough, preserves, candied pistachio, honey.</div>
+            </div>
+            <div class="menu-item-price">$16</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Beef Carpaccio</div>
+              <div class="menu-item-desc">Capers, tomato, grana, shallot, arugula, chili oil, tostada.</div>
+            </div>
+            <div class="menu-item-price">$16</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Risotto</div>
+              <div class="menu-item-desc">Black truffle, parmesan, fresh herbs.</div>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Mushroom &amp; Goat Cheese Pate</div>
+              <div class="menu-item-desc">Crostini, pea shoots, radish, lavender.</div>
+            </div>
+            <div class="menu-item-price">$14</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Calamari</div>
+              <div class="menu-item-desc">N'duja, potatoes, crushed tomato.</div>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Seasonal Pasta</div>
+              <div class="menu-item-desc">RP's campanelli, pesto cream, seasonal vegetables, walnuts.</div>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Roasted Vegetables</div>
+              <div class="menu-item-desc">Mushroom, potato, squash, brussels, cauliflower, aioli.</div>
+            </div>
+            <div class="menu-item-price">$16</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Mixed Olives</div>
+            <div class="menu-item-price">$8</div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Salads -->
+      <div class="menu-panel hidden" id="tab-salads" role="tabpanel" aria-labelledby="btn-salads">
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-name">Market Salad</div>
+            <div class="menu-item-price">$9</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Beet Salad</div>
+              <div class="menu-item-desc">Golden and red beets, edible flowers, mustard puree.</div>
+            </div>
+            <div class="menu-item-price">$11</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Panzanella</div>
+            <div class="menu-item-price">$14</div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-panel hidden" id="tab-desserts" role="tabpanel" aria-labelledby="btn-desserts">
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-left">
+              <div class="menu-item-name">Sticky Ginger Cake</div>
+              <div class="menu-item-desc">Whipped cream, candied nuts, fresh mint.</div>
+            </div>
+            <div class="menu-item-price">$9</div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-name">Mousse</div>
+            <div class="menu-item-price">$9</div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOD GALLERY ===== -->
+  <section id="gallery" class="gallery-section">
+    <div class="wrap">
+      <p class="eyebrow reveal">The Food</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-col gallery-col--1">
+        <div class="gallery-item" data-full="assets/dish_3.jpg">
+          <img src="assets/dish_3.jpg" alt="Specialty pizza on wooden board by candlelight" loading="lazy">
+          <div class="gallery-hover-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="gallery-item" data-full="assets/dish_4.jpg">
+          <img src="assets/dish_4.jpg" alt="Gnocchi with truffle and mushroom in white bowl" loading="lazy">
+          <div class="gallery-hover-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="gallery-col gallery-col--2">
+        <div class="gallery-item" data-full="assets/dish_2.jpg">
+          <img src="assets/dish_2.jpg" alt="Market salad with edible flowers and microgreens" loading="lazy">
+          <div class="gallery-hover-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="gallery-item" data-full="assets/dish_6.jpg">
+          <img src="assets/dish_6.jpg" alt="Sticky ginger cake with whipped cream and candied nuts" loading="lazy">
+          <div class="gallery-hover-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="gallery-item gallery-item--wide" data-full="assets/dish_7.jpg">
+          <img src="assets/dish_7.jpg" alt="Beet salad with edible flowers and mustard puree" loading="lazy">
+          <div class="gallery-hover-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="gallery-col gallery-col--3">
+        <div class="gallery-item" data-full="assets/dish_5.jpg">
+          <img src="assets/dish_5.jpg" alt="Fresh pizza from oven on flour-dusted wooden board" loading="lazy">
+          <div class="gallery-hover-overlay" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="lightbox-backdrop"></div>
+    <img id="lightboxImg" src="" alt="" class="lightbox-img">
+    <button id="lightboxClose" class="lightbox-close" aria-label="Close photo">&times;</button>
+  </div>
+
+  <!-- ===== THE PLACE ===== -->
+  <section id="place" class="place-section">
+    <div class="place-inner">
+      <div class="place-photo">
+        <img src="assets/interior_1.jpg" alt="Grampa's Pizzeria dining room with dark walls and communal tables" loading="lazy">
+      </div>
+      <div class="place-copy">
+        <p class="eyebrow reveal">Find Us</p>
+        <h2 class="place-headline reveal">Dark walls. Communal tables. Willy Street.</h2>
+        <p class="place-desc reveal">1374 Williamson Street, Madison. Look for the gooseneck lights. The room is exactly what it looks like: a neighborhood place that takes the food seriously and doesn't make a fuss about it. Come as you are.</p>
+
+        <div class="place-info reveal">
+          <div class="info-block">
+            <h3 class="info-label">Hours</h3>
+            <p class="info-text">
+              Sun &ndash; Thu: 4:00 &ndash; 9:00 pm<br>
+              Fri &ndash; Sat: 4:00 &ndash; 10:00 pm
+            </p>
+            <p class="info-note">Hours may vary -- call ahead.*</p>
+          </div>
+          <div class="info-block">
+            <h3 class="info-label">Reservations</h3>
+            <p class="info-text">Book up to a week out on Resy.<br>Patio is first-come, first-served.</p>
+            <a href="https://resy.com/cities/madison-wi/venues/grampas-pizzeria" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Reserve on Resy</a>
+          </div>
+          <div class="info-block">
+            <h3 class="info-label">Order &amp; Delivery</h3>
+            <p class="info-text">
+              <a href="https://order.toasttab.com/online/grampas-pizzeria" target="_blank" rel="noopener">Order Takeout on ToastTab</a><br>
+              Delivery on EatStreet<br>
+              Gift cards through ToastTab
+            </p>
+          </div>
+          <div class="info-block">
+            <h3 class="info-label">Contact</h3>
+            <p class="info-text">
+              <a href="tel:6082839580">(608) 283-9580</a><br>
+              <a href="mailto:info@grampaspizzeria.com">info@grampaspizzeria.com</a>
+            </p>
+          </div>
+        </div>
+
+        <p class="hours-disclaimer">* Live site shows Sun-Thu 4-9pm, Fri-Sat 4-10pm. A separate source listed Tue-Sat 5-9pm. Confirm current hours with Gilbert before launch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HERITAGE STRIP ===== -->
+  <section id="heritage-strip" class="heritage-strip-section" aria-label="Family heritage photos">
+    <div class="heritage-strip-scroll">
+      <div class="heritage-strip-item">
+        <img src="assets/staff_4.jpg" alt="Grampa Bill and Grandma receiving a trophy at a community banquet" loading="lazy">
+        <span class="strip-caption">a community night out, 1950s</span>
+      </div>
+      <div class="heritage-strip-item">
+        <img src="assets/staff_2.jpg" alt="Grampa Bill with his friend Marlin" loading="lazy">
+        <span class="strip-caption">grampa bill and Marlin</span>
+      </div>
+      <div class="heritage-strip-item">
+        <img src="assets/exterior_1.jpg" alt="Grampa Bill outside the original restaurant location" loading="lazy">
+        <span class="strip-caption">grampa bill, original location</span>
+      </div>
+      <div class="heritage-strip-item">
+        <img src="assets/staff_5.jpg" alt="Portrait, present day" loading="lazy">
+        <span class="strip-caption">still here</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVE CTA ===== -->
+  <section id="reserve" class="cta-section">
+    <div class="cta-photo" style="background-image: url('assets/exterior_2.jpg');" aria-hidden="true"></div>
+    <div class="cta-overlay" aria-hidden="true"></div>
+    <div class="cta-content wrap">
+      <h2 class="cta-headline reveal">Come to the table.</h2>
+      <div class="cta-buttons reveal">
+        <a href="https://resy.com/cities/madison-wi/venues/grampas-pizzeria" class="btn btn-primary" target="_blank" rel="noopener">Reserve on Resy</a>
+        <a href="https://order.toasttab.com/online/grampas-pizzeria" class="btn btn-ghost" target="_blank" rel="noopener">Order Takeout</a>
+      </div>
+      <p class="cta-address reveal">1374 Williamson Street, Madison WI &nbsp;&bull;&nbsp; (608) 283-9580</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-rule" aria-hidden="true"></div>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Grampa's Pizzeria" class="footer-logo">
+        <p class="footer-tagline">A family recipe since grampa Bill.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4 class="footer-col-title">Hours</h4>
+          <p>Sun &ndash; Thu: 4:00 &ndash; 9:00 pm</p>
+          <p>Fri &ndash; Sat: 4:00 &ndash; 10:00 pm</p>
+          <p class="footer-small">Confirm hours before your visit.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Visit</h4>
+          <p>1374 Williamson Street<br>Madison, WI 53703</p>
+          <p><a href="tel:6082839580">(608) 283-9580</a></p>
+          <p><a href="mailto:info@grampaspizzeria.com">info@grampaspizzeria.com</a></p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Order &amp; Connect</h4>
+          <p><a href="https://resy.com/cities/madison-wi/venues/grampas-pizzeria" target="_blank" rel="noopener">Reserve on Resy</a></p>
+          <p><a href="https://order.toasttab.com/online/grampas-pizzeria" target="_blank" rel="noopener">Order Takeout</a></p>
+          <p><a href="https://www.eatstreet.com" target="_blank" rel="noopener">Delivery on EatStreet</a></p>
+          <p><a href="https://order.toasttab.com/online/grampas-pizzeria" target="_blank" rel="noopener">Gift Cards</a></p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/grampaspizzeria" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/grampaspizzeria" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom wrap">
+      <p>&copy; 2026 Grampa's Pizzeria, 1374 Williamson Street, Madison WI</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
